@@ -2,6 +2,7 @@ platform: Android
 buildPlatform: ReactNative, JavaKotlin
 displayName: Ostorlab Security Scan
 description: "Uploads the built APK, AAB or IPA to Ostorlab and starts a security scan"
+category: "security"
 docsUrl: https://docs.appcircle.io/workflows/common-workflow-steps/ostorlab-security-scan
 requiredComponents: "appcircle_android_build"
 precedingComponents: "appcircle_android_sign"
