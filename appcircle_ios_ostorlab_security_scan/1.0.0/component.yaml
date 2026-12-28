@@ -2,6 +2,7 @@ platform: iOS
 buildPlatform: ObjectiveCSwift, ReactNative
 displayName: Ostorlab Security Scan
 description: "Uploads the built APK, AAB or IPA to Ostorlab and starts a security scan"
+category: "security"
 docsUrl: https://docs.appcircle.io/workflows/common-workflow-steps/ostorlab-security-scan
 requiredComponents: "appcircle_ios_build_sign"
 precedingComponents:
