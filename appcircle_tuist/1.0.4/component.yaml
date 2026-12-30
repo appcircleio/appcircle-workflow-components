@@ -2,7 +2,7 @@ platform: iOS
 buildPlatform: ObjectiveCSwift
 displayName: Tuist Install
 description: "Install Tuist and Generate a Project."
-category: "utility"
+category: "dependencies"
 docsUrl: https://docs.appcircle.io/workflows/ios-specific-workflow-steps/tuist
 requiredComponents: "appcircle_git_clone"
 precedingComponents: 

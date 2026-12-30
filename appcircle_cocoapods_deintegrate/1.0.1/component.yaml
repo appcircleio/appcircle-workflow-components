@@ -2,7 +2,7 @@ platform: iOS
 buildPlatform:
 displayName: Cocoapods Deintegrate
 description: "Remove all traces of CocoaPods from the project."
-category: "utility"
+category: "dependencies"
 webUrl: https://github.com/appcircleio/appcircle-cocoapods-deintegrate-component
 repoUrl: https://github.com/appcircleio/appcircle-cocoapods-deintegrate-component.git
 commit: c02a0df
