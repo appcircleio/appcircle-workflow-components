@@ -2,7 +2,7 @@ platform: iOS
 buildPlatform:
 displayName: "Xcode Select"
 description: "Use to specify xcode version."
-category: "utility"
+category: "tools"
 docsUrl: https://docs.appcircle.io/workflows/ios-specific-workflow-steps/xcode-select
 requiredComponents:
 precedingComponents:

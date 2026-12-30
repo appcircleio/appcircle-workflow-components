@@ -2,7 +2,7 @@ platform: iOS
 buildPlatform:
 displayName: "Xcode Select"
 description: "Use to specify xcode version."
-category: "utility"
+category: "tools"
 webUrl: https://github.com/appcircleio/appcircle-xcode-select-component
 repoUrl: https://github.com/appcircleio/appcircle-xcode-select-component.git
 commit: f94a19c
